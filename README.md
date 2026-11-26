@@ -15,7 +15,7 @@
 
 - ⚡ Fun fact: **I think I am a design student**
   
-- 👨‍💻 All of my projects are available at: [my portfolio](https://allisonloosg.wixsite.com/allison)
+- 👨‍💻 All of my projects are available at: [my portfolio](https://ally-lh.github.io)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
